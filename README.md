@@ -1,5 +1,5 @@
 \# Pizza Order (C# Windows Forms)
-
+![Pizza Order Dark Mode](assets/preview.png)
 
 
 A desktop pizza ordering application built with C# and Windows Forms, featuring a custom Dark Mode UI, live order summary synchronization, and order confirmation/reset controls.
